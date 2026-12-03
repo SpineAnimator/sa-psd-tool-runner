@@ -22,3 +22,19 @@ This repository is a **public GitHub-hosted Actions workflow provider** for PSD/
 - The checkout uses `persist-credentials: false`.
 - Private source access is read-only and provided by the public caller's Actions secret; secrets are never printed.
 - Public runner code is orchestration and validation logic only; private PSDs and derived assets remain ephemeral on the hosted runner.
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- Public-safe PSD / PSB validation runner sector Wiki page: **UNMAPPED** — the detailed SA runner and native Editor validation contract is access-controlled.
+- Remediation owner: SpineAnimator CI / product documentation
+- Remediation: publish a public-safe reusable-workflow contract page without private source, runner credentials or licensed Editor configuration.
+
+### Ownership
+- Reusable GitHub-hosted PSD/PSB and Spine validation workflow: this repository
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
